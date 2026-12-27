@@ -46,7 +46,7 @@ def verify_pck_v4(pck_bytes: bytes, mod_id: str) -> list[str]:
     for _ in range(count):
         (length,) = struct.unpack_from("<I", pck_bytes, pos)
         pos += 4
-        raw_path = pck_bytes[pos : pos + length].decode("utf-8")
+        raw_path = pck_bytes[pos : pos + length].decode("utf-8").rstrip("\x00")
         pos += length
         assert raw_path.startswith(prefix), f"Disallowed path outside {prefix}: {raw_path}"
         assert ".." not in raw_path and "\\" not in raw_path and ":" not in raw_path
