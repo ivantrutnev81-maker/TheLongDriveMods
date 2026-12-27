@@ -1,0 +1,11 @@
+config_version=5
+[application]
+config/name="TLD Library Tests"
+config/use_custom_user_dir=true
+config/custom_user_dir_name="TLD"
+config/version="2026/12/25"
+[display]
+window/size/viewport_width=484
+window/size/viewport_height=490
+[rendering]
+renderer/rendering_method="gl_compatibility"

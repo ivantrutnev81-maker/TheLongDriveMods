@@ -1,0 +1,5 @@
+.godot/
+dist/
+tools/test_profile/
+__pycache__/
+*.log
