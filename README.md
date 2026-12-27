@@ -24,6 +24,7 @@
 | **TLD Library 1.1** | Загрузчик модов в главном меню **МОДЫ** | [TheLongDriveMods](https://github.com/ivantrutnev81-maker/TheLongDriveMods) | Устанавливается отдельно (EXE) |
 | **Основной каталог** | Список модов `main/catalog.json` | [tld-mods-catalog](https://github.com/ivantrutnev81-maker/tld-mods-catalog) | Подключён по умолчанию |
 | **TLD FrameTime** | Оптимизация CPU/мира (5 скриптов), профили графики, F7 | [tld-mod-optimizer](https://github.com/ivantrutnev81-maker/tld-mod-optimizer) | Доступен в каталоге (`v2.0.0`, `v2.1.0`, `v3.1.0`) |
+| **CS-16 Shop Mod** | Магазины оружия, аэротруба-скупщик, Lucky 777, мультиплеер (Clean Edition) | [tld-mod-cs-shop](https://github.com/ivantrutnev81-maker/tld-mod-cs-shop) | Доступен в каталоге (`v1.6.0`) |
 
 ## Галерея
 
